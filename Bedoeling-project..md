@@ -1,0 +1,1 @@
+Via de laptop connectie maken (client) met een rasperri pi (server )dat dan data uitstuurd naar 1 van de 3 ESP32 .Kunnen ook meer of minder zijn , hangt af hoe vlot het gaat. De ESP32's sturen dan ook data terug naar de server wat dan uiteindelijk terug data stuurt naar de hoofdclietn , in dit geval de laptop 
