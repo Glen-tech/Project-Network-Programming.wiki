@@ -1,1 +1,1 @@
-![image](https://github.com/Glen-tech/Project-Network-Programming/issues/1#issuecomment-624014785)
+![image](https://github.com/Glen-tech/Project-Network-Programming/issues/1#issuecomment-624014785.png)
