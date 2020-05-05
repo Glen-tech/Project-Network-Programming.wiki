@@ -1,4 +1,4 @@
-**Hardware control over the internet.**
+**Hardware control and over the internet.**
 
 
 De uiteindelijke doel van deze project is de mogelijkheid voor hardware aan te sturen via het internet. De microcontrollers wat hier gebruikt zijn de ESP32's. Aangezien dat de communicatie via de zmq library gebeurt hebben we alleen maar de mogelijkheid voor de waardes via de ESP32 te sturen. Voor boodschappen te ontvangen is de ESP32 te beperkt.
