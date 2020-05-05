@@ -3,7 +3,9 @@
 
 De uiteindelijke doel van deze project is de mogelijkheid voor hardware aan te sturen via het internet. De microcontrollers wat hier gebruikt zijn de ESP32's. Aangezien dat de communicatie via de zmq library gebeurt hebben we alleen maar de mogelijkheid voor de waardes via de ESP32 te sturen. Voor boodschappen te ontvangen is de ESP32 te beperkt.
 
-Aan 1 ESP32 is een temperatuur sensor en licht sensor verbonden. Dit stuurt zelfstandig de gegevens naar de broker. Wanneer dat de temperatuur te hoog is zal de ventilator (nu in dit geval een licht) in werking treden. Deze boodschap zal ook verstuurd worden dat de ventilator aan is. Dit onder Temperatuur>Bureau>Ventilator_staat_aan>"Waarde">
+Aan 1 ESP32 is een temperatuur sensor en licht sensor verbonden. Dit stuurt zelfstandig de gegevens naar de broker onder een samengestelde bericht. Wanneer dat de temperatuur te hoog is zal de ventilator (nu in dit geval een licht) in werking treden.
+
+Deze boodschap zal ook verstuurd worden dat de ventilator aan is. Dit onder temperatuur>Bureau>Ventilator_staat_aan>"Waarde">. De samengestelde bericht wordt opgevangen door de client (de laptop) en ontleed.
 
 De gebruiker heeft de mogelijkheid voor deze waardes te filteren via de cliënt code. Wanneer 1 ingedrukt wordt zal alleen de temperatuur gegeven worden onder de tag Temperatuur>Bureau>"waarde"> bij de reciever code. Hetzelfde geldt ook wanneer de gebruiker op 2 drukt voor de analoge waardes te zien van de lichtsensor. Dit onder de boodschap Licht>Bureau>"waarde">.
 
