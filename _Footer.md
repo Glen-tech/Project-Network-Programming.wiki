@@ -1,1 +1,1 @@
-![ProjectNetwerken](https://user-images.githubusercontent.com/57532453/82846791-e2a19e80-9eea-11ea-9bab-c178a0af798a.png)
+![ProjectNetwerken(1)](https://user-images.githubusercontent.com/57532453/82846909-652a5e00-9eeb-11ea-9944-b1baa8eee632.png)
