@@ -6,6 +6,8 @@ On the ESP32, there is a temperure sensor and light sensor. This is a stand-alon
 
 The commando's for data filtering happens with the client.cpp terminal 
 These are :  
+
+
      - Data>ESPbureau>temp> : the reciever will now only show the tempature of the desk on the reciever.cpp terminal
      
      - Data>ESPbureau>licht>: the reciever will now only show the light intensity of the desk on the reciever.cpp terminal
